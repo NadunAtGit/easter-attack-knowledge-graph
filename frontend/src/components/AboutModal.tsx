@@ -58,9 +58,17 @@ export default function AboutModal({ stats, onClose }: { stats: GraphStats; onCl
           </Block>
 
           <Block title="Ethics and limitations">
-            Victims and children are deliberately excluded. Chapter 13 is absent from the public copy of the report, and the appendices
+            Victims and children are deliberately excluded, and so are low-profile private individuals: people with no official
+            or attacker role who are mentioned only once or twice
+            {stats.excludedPrivate ? ` (${stats.excludedPrivate} people left out of this public version)` : ""}. Chapter 13 is absent from the public copy of the report, and the appendices
             were not processed. Titles such as “the IGP” were linked to the office holder at the time of the events; a few later
             references may concern an acting holder. Bare surnames that could mean several people were left unmerged.
+          </Block>
+
+          <Block title="Responsible use">
+            This is a portfolio project about extracting reliable structure from long documents. Please do not use it to target
+            individuals or communities. If you are named here and believe something is wrong, please get in touch through the
+            project's GitHub page and it will be reviewed and corrected.
           </Block>
 
           <p className="text-xs text-zinc-500">

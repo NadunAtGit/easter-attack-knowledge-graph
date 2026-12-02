@@ -37,6 +37,7 @@ export interface GraphStats {
   communities: number;
   metricsSource: string;
   exported: string;
+  excludedPrivate?: number;
   audit?: { n: number; correct: number; partly: number; wrong: number };
 }
 

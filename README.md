@@ -154,10 +154,21 @@ These describe what the Commission recorded about the flow of information; the g
 ## Ethics
 
 - The graph reflects **the Commission's report**, not a court verdict. Each edge stores whether the report states it as an established finding, witness testimony or an allegation, and links to the exact passage.
-- **Victims and children are excluded** — by an extraction rule and an explicit exclusion step after entity resolution.
+- **Victims and children are excluded**, by an extraction rule and an explicit exclusion step after entity resolution.
 - People who appear only in passing, and authors of cited sources, are not extracted.
+- **The public web demo leaves out low-profile private individuals:** people with no official, attacker or extremist role who are mentioned only once or twice and are not in the report's own alias table (87 people). The analysis notebooks keep the full graph.
 - Title-to-person links (e.g. "the IGP") were made only where the report associates the person with the post, and were reviewed by hand.
 - The report PDF itself is not redistributed in this repository.
+
+---
+
+## Responsible use
+
+This is a portfolio project about extracting reliable, verifiable structure from long documents with LLMs. It is not an investigation, and it adds no information beyond the public Commission report.
+
+- Please don't use it to target, harass or stereotype individuals or communities. The attacks were carried out by a small group; the graph is not a statement about any religious or ethnic community.
+- Every relationship links to its quote and page in the report. Read the evidence before drawing conclusions from a connection.
+- **Corrections:** if you are named here and believe something is inaccurate or should not be shown, please open an issue on this repository and it will be reviewed promptly.
 
 ---
 
@@ -207,6 +218,17 @@ NEO4J_PASSWORD=...
 
 Every notebook is re-runnable: extraction results are cached per chunk, and review decisions are kept between runs.
 
+### Web app
+
+```powershell
+python scripts\export_graph.py          # writes frontend/public/data/graph.json (privacy filter on)
+python scripts\export_graph.py --keep-all   # include every person (local use only)
+cd frontend
+npm install
+npm run dev                             # http://localhost:5173
+npm run build; npx wrangler deploy      # publish to Cloudflare
+```
+
 ### Example Cypher
 
 ```cypher
@@ -236,12 +258,15 @@ easter-attack-kg/
 │   ├── interim/              # cleaned pages, chunks, per-chunk LLM output (not committed)
 │   ├── processed/            # nodes.csv, edges.csv, relation tables (not committed)
 │   └── gold/                 # edge_audit.csv — manual precision audit
+├── scripts/
+│   └── export_graph.py       # Neo4j/CSV → frontend/public/data/graph.json
+├── frontend/             # React + TypeScript + Tailwind + Sigma.js web app
 ├── src/easter_kg/        # package skeleton for refactoring the notebooks into modules
 └── requirements.txt
 ```
 
 ## Tech stack
-Python · PyMuPDF · Pydantic · OpenAI SDK (DeepInfra / Groq) · `gpt-oss-120b` · RapidFuzz · pandas · Neo4j 5 · Cypher · APOC · Graph Data Science
+Python · PyMuPDF · Pydantic · OpenAI SDK (DeepInfra / Groq) · `gpt-oss-120b` · RapidFuzz · pandas · Neo4j 5 · Cypher · APOC · Graph Data Science · React · TypeScript · Tailwind CSS · Sigma.js · Cloudflare Workers
 
 ## Source
 Presidential Commission of Inquiry to Investigate and Inquire into the Easter Sunday Attacks — Final Report, Volume 1 (31 January 2021).

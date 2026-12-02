@@ -1,12 +1,14 @@
 """Export the knowledge graph to frontend/public/data/graph.json.
 
 Usage (from the project root, venv active):
-    python scripts/export_graph.py
+    python scripts/export_graph.py              # public version (privacy filter on)
+    python scripts/export_graph.py --keep-all   # include every person
 
 Reads data/processed/nodes.csv + edges.csv and takes the GDS metrics
 (pagerank, betweenness, degree, community) from Neo4j. If Neo4j is not
 running, the metrics are computed locally with networkx instead.
 """
+import argparse
 import json
 import math
 import os
@@ -20,6 +22,12 @@ ROOT = Path(__file__).resolve().parents[1]
 PROC = ROOT / "data" / "processed"
 OUT = ROOT / "frontend" / "public" / "data" / "graph.json"
 AUDIT = ROOT / "data" / "gold" / "edge_audit.csv"
+
+# Privacy filter for the public site: leave out low-profile private individuals,
+# i.e. people with no official/attacker role, mentioned this many times or fewer,
+# who are not in the report's own alias table (gazetteer).
+PRIVATE_ROLES = {"Other", "Witness", None}
+PRIVATE_MAX_MENTIONS = 2
 
 
 def split(v, sep="|"):
@@ -76,6 +84,10 @@ def metrics_from_networkx(nodes, edges):
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--keep-all", action="store_true", help="do not apply the privacy filter")
+    args = ap.parse_args()
+
     nodes = pd.read_csv(PROC / "nodes.csv")
     edges = pd.read_csv(PROC / "edges.csv")
 
@@ -83,6 +95,18 @@ def main():
     META = {"O_coi"}
     nodes = nodes[~nodes.id.isin(META)]
     edges = edges[~edges.src.isin(META) & ~edges.tgt.isin(META)]
+
+    excluded_private = 0
+    if not args.keep_all:
+        role = nodes.main_role.where(nodes.main_role.notna(), None)
+        private = (nodes.label.eq("Person") & role.isin(PRIVATE_ROLES)
+                   & nodes.mentions.le(PRIVATE_MAX_MENTIONS) & ~nodes.in_gazetteer.astype(bool))
+        drop = set(nodes.id[private])
+        excluded_private = len(drop)
+        nodes = nodes[~nodes.id.isin(drop)]
+        edges = edges[~edges.src.isin(drop) & ~edges.tgt.isin(drop)]
+        print(f"Privacy filter: left out {excluded_private} low-profile private individuals "
+              f"(use --keep-all to include them)")
 
     try:
         metrics, source = metrics_from_neo4j()
@@ -132,7 +156,8 @@ def main():
     stats = {"nodes": len(out_nodes), "edges": len(out_edges),
              "relationTypes": int(edges.type.nunique()),
              "communities": int(metrics.community.nunique()),
-             "metricsSource": source, "exported": date.today().isoformat()}
+             "metricsSource": source, "exported": date.today().isoformat(),
+             "excludedPrivate": excluded_private}
     if AUDIT.exists():
         a = pd.read_csv(AUDIT, dtype=str).fillna("")
         c = a.correct.str.strip().str.lower().str[:1]
