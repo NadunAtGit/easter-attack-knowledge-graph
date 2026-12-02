@@ -9,6 +9,7 @@
 }
 
 html, body, #root { height: 100%; }
+#root { height: 100dvh; }
 body { @apply bg-ink text-zinc-200 antialiased; }
 
 /* thin, dark scrollbars */

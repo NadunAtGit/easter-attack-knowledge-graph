@@ -18,7 +18,7 @@ interface Props {
 export default function Sidebar(p: Props) {
   const current = STORIES.find((s) => s.id === p.story)!;
   return (
-    <aside className="flex h-full flex-col gap-6 overflow-y-auto p-5">
+    <aside className="flex h-full flex-col gap-6 overflow-y-auto p-5 pt-6">
       <Section title="Story">
         <div className="grid gap-1.5">
           {STORIES.map((s) => (

@@ -22,6 +22,7 @@ const EDGE = "#3a3f4c";
 const ACCENT = "#c8a24a";
 const LABEL = "#d4d4d8";
 const FONT = "Inter, ui-sans-serif, system-ui, sans-serif";
+const SHEET_SHIFT = -0.45;     // sign verified visually: moves the node up on screen
 
 export default function GraphView({ graph, colorMode, visibleNodes, visibleEdges, selected, onSelect, fitKey }: Props) {
   const container = useRef<HTMLDivElement>(null);
@@ -132,7 +133,13 @@ export default function GraphView({ graph, colorMode, visibleNodes, visibleEdges
     const sigma = sigmaRef.current;
     if (!sigma || !selected) return;
     const d = sigma.getNodeDisplayData(selected);
-    if (d) sigma.getCamera().animate({ x: d.x, y: d.y, ratio: Math.min(sigma.getCamera().ratio, 0.35) }, { duration: 600 });
+    if (!d) return;
+    const ratio = Math.min(sigma.getCamera().ratio, 0.35);
+    // on phones the profile is a bottom sheet: place the node in the visible top part instead of the centre
+    const { width, height } = sigma.getDimensions();
+    const isPhone = window.matchMedia("(max-width: 767px)").matches;
+    const offset = isPhone ? SHEET_SHIFT * ratio * (height / Math.min(width, height)) : 0;
+    sigma.getCamera().animate({ x: d.x, y: d.y + offset, ratio }, { duration: 600 });
   }, [selected]);
 
   const cam = () => sigmaRef.current?.getCamera();

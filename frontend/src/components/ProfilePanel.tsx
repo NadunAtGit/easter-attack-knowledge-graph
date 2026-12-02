@@ -31,8 +31,8 @@ export default function ProfilePanel({ graph, node, rank, visibleEdges, onSelect
   const total = groups.reduce((n, [, l]) => n + l.length, 0);
 
   return (
-    <aside className="flex h-full flex-col">
-      <header className="border-b border-line p-5">
+    <aside className="flex h-full min-h-0 flex-1 flex-col overflow-y-auto md:overflow-hidden">
+      <header className="border-b border-line p-4 md:p-5">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
             <div className="mb-1 flex items-center gap-2 text-xs uppercase tracking-wider text-zinc-500">
@@ -68,7 +68,7 @@ export default function ProfilePanel({ graph, node, rank, visibleEdges, onSelect
         )}
       </header>
 
-      <div className="flex-1 overflow-y-auto p-5">
+      <div className="p-4 md:min-h-0 md:flex-1 md:overflow-y-auto md:p-5">
         <h3 className="mb-3 text-xs font-medium uppercase tracking-wider text-zinc-500">
           Relationships ({total}) · with evidence from the report
         </h3>
