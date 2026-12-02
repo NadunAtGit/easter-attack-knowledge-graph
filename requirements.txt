@@ -31,3 +31,5 @@ pyvis
 pytest
 ruff
 jupyter
+
+openai
