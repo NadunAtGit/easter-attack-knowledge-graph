@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets
+.env
+
+# Data (large or sensitive; keep only folder placeholders)
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+# gold labels are small and hand-made, so commit them
+!data/gold/*
+
+# Neo4j docker volumes
+neo4j/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# LLM response cache / logs
+.cache/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

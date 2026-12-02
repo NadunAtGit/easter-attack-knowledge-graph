@@ -1,0 +1,33 @@
+# PDF ingest
+pymupdf
+pdfplumber
+
+# NLP
+spacy
+rapidfuzz
+unidecode
+
+# LLM structured extraction
+anthropic
+instructor
+pydantic
+tenacity
+
+# Data
+pandas
+pyyaml
+python-dotenv
+tqdm
+
+# Graph
+neo4j
+graphdatascience
+
+# Demo UI
+streamlit
+pyvis
+
+# Dev
+pytest
+ruff
+jupyter

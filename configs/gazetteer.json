@@ -1,0 +1,537 @@
+{
+  "persons": [
+    {
+      "id": "P_zaharan",
+      "type": "Person",
+      "canonical_name": "Zaharan",
+      "full_name": "Mohammadu Cassim Mohammadu Jaharan",
+      "aliases": [
+        "Zaharan",
+        "Mohammadu Cassim Mohammadu Jaharan",
+        "Abu Ubaida"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_naufer",
+      "type": "Person",
+      "canonical_name": "Naufer",
+      "full_name": "Mohammadu Ibrahim Mohammadu Naufer",
+      "aliases": [
+        "Naufer",
+        "Mohammadu Ibrahim Mohammadu Naufer",
+        "Abu Shaid"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_rilwan",
+      "type": "Person",
+      "canonical_name": "Rilwan",
+      "full_name": "Mohammadu Cassim Mohammadu Rilwan",
+      "aliases": [
+        "Rilwan",
+        "Mohammadu Cassim Mohammadu Rilwan",
+        "Abu Jal Al Quittal"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_shaini",
+      "type": "Person",
+      "canonical_name": "Shaini",
+      "full_name": "Mohammadu Cassim Mohammadu Shaini",
+      "aliases": [
+        "Shaini",
+        "Mohammadu Cassim Mohammadu Shaini"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_milhan",
+      "type": "Person",
+      "canonical_name": "Milhan",
+      "full_name": "Hayathu Mohammadu Ahamadu Milhan",
+      "aliases": [
+        "Milhan",
+        "Hayathu Mohammadu Ahamadu Milhan",
+        "Abu Sila",
+        "Abu Halith"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_ilham",
+      "type": "Person",
+      "canonical_name": "Ilham",
+      "full_name": "Mhammad Ibrahim Ilham Ahamed",
+      "aliases": [
+        "Ilham",
+        "Mhammad Ibrahim Ilham Ahamed",
+        "Abu Bara"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_inshaf",
+      "type": "Person",
+      "canonical_name": "Inshaf",
+      "full_name": "Mohammad Ibrahim Inshaf Ahamed",
+      "aliases": [
+        "Inshaf",
+        "Mohammad Ibrahim Inshaf Ahamed"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_sadeeq",
+      "type": "Person",
+      "canonical_name": "Sadeeq",
+      "full_name": "Mohammad Ibrahim Sadeeq Abdulla",
+      "aliases": [
+        "Sadeeq",
+        "Mohammad Ibrahim Sadeeq Abdulla",
+        "Abu Umar"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_hasthun",
+      "type": "Person",
+      "canonical_name": "Hasthun",
+      "full_name": "Achchi Mohammadu Mohamadu Hasthun",
+      "aliases": [
+        "Hasthun",
+        "Achchi Mohammadu Mohamadu Hasthun",
+        "Abu Mohammad"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_jameel",
+      "type": "Person",
+      "canonical_name": "Jameel",
+      "full_name": "Abdul Latheef Jameel Mohammad",
+      "aliases": [
+        "Jameel",
+        "Abdul Latheef Jameel Mohammad",
+        "Abu Hamza"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_muath",
+      "type": "Person",
+      "canonical_name": "Muath",
+      "full_name": "Alawudeen Ahamed Muath",
+      "aliases": [
+        "Muath",
+        "Alawudeen Ahamed Muath"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_shahid",
+      "type": "Person",
+      "canonical_name": "Shahid",
+      "full_name": "Mohammad Ibrahim Abdul Haq",
+      "aliases": [
+        "Shahid",
+        "Mohammad Ibrahim Abdul Haq",
+        "Abu Falah"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_mubarak",
+      "type": "Person",
+      "canonical_name": "Mubarak",
+      "full_name": "Mohomad Azam Mohomad Mubarak",
+      "aliases": [
+        "Mubarak",
+        "Mohomad Azam Mohomad Mubarak",
+        "Abu Abdulla"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_gaffor_mama",
+      "type": "Person",
+      "canonical_name": "Gaffor Mama",
+      "full_name": "Mohommad Sareebu Adam Lebbe",
+      "aliases": [
+        "Gaffor Mama",
+        "Mohommad Sareebu Adam Lebbe"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_azad",
+      "type": "Person",
+      "canonical_name": "Azad",
+      "full_name": "Mohammad Nazar Mohammad Azad",
+      "aliases": [
+        "Azad",
+        "Mohammad Nazar Mohammad Azad",
+        "Abu Mukthar"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_army_mohideen",
+      "type": "Person",
+      "canonical_name": "Army Mohideen",
+      "full_name": "Badurdeen Mohomed Mohideen",
+      "aliases": [
+        "Army Mohideen",
+        "Badurdeen Mohomed Mohideen"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_niyas",
+      "type": "Person",
+      "canonical_name": "Niyas",
+      "full_name": "Ahamed Lebbe Mohammad Niyas",
+      "aliases": [
+        "Niyas",
+        "Ahamed Lebbe Mohammad Niyas"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_hadiya",
+      "type": "Person",
+      "canonical_name": "Hadiya",
+      "full_name": "Abdul Cader Fathima Hadiya",
+      "aliases": [
+        "Hadiya",
+        "Abdul Cader Fathima Hadiya"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_sara",
+      "type": "Person",
+      "canonical_name": "Sara",
+      "full_name": "Mahendran Pulasthini aka Sara Jesmin",
+      "aliases": [
+        "Sara",
+        "Mahendran Pulasthini aka Sara Jesmin"
+      ],
+      "source_page": 20
+    },
+    {
+      "id": "P_omarkatha",
+      "type": "Person",
+      "canonical_name": "Omarkatha",
+      "full_name": "Fathima Shifana Omarkaththa",
+      "aliases": [
+        "Omarkatha",
+        "Fathima Shifana Omarkaththa"
+      ],
+      "source_page": 20
+    }
+  ],
+  "organizations": [
+    {
+      "id": "O_acju",
+      "type": "Organization",
+      "canonical_name": "All Ceylon Jamayyathul Ulma",
+      "aliases": [
+        "ACJU",
+        "All Ceylon Jamayyathul Ulma"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_actj",
+      "type": "Organization",
+      "canonical_name": "All Ceylon Thowheed Jamath",
+      "aliases": [
+        "ACTJ",
+        "All Ceylon Thowheed Jamath"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_bbs",
+      "type": "Organization",
+      "canonical_name": "Bodu Bala Sena",
+      "aliases": [
+        "BBS",
+        "Bodu Bala Sena"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_coi",
+      "type": "Organization",
+      "canonical_name": "Commission of Inquiry",
+      "aliases": [
+        "COI",
+        "Commission of Inquiry"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_ctu",
+      "type": "Organization",
+      "canonical_name": "Counter Terrorism Unit",
+      "aliases": [
+        "CTU",
+        "Counter Terrorism Unit"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_cid",
+      "type": "Organization",
+      "canonical_name": "Criminal Investigation Department",
+      "aliases": [
+        "CID",
+        "Criminal Investigation Department"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_dmi",
+      "type": "Organization",
+      "canonical_name": "Directorate of Military Intelligence",
+      "aliases": [
+        "DMI",
+        "Directorate of Military Intelligence"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_feto",
+      "type": "Organization",
+      "canonical_name": "Fethullah Gulen Organization",
+      "aliases": [
+        "FETO",
+        "Fethullah Gulen Organization"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_fcid",
+      "type": "Organization",
+      "canonical_name": "Financial Crimes Investigation Department",
+      "aliases": [
+        "FCID",
+        "Financial Crimes Investigation Department"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_gosl",
+      "type": "Organization",
+      "canonical_name": "Government of Sri Lanka",
+      "aliases": [
+        "GOSL",
+        "Government of Sri Lanka"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_is",
+      "type": "Organization",
+      "canonical_name": "Islamic State",
+      "aliases": [
+        "IS",
+        "Islamic State"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_isis",
+      "type": "Organization",
+      "canonical_name": "Islamic State of Iraq and Sham",
+      "aliases": [
+        "ISIS",
+        "Islamic State of Iraq and Sham"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_iaswj",
+      "type": "Organization",
+      "canonical_name": "Isthihad Ahlul Sunnath Wal Jamath",
+      "aliases": [
+        "IASWJ",
+        "Isthihad Ahlul Sunnath Wal Jamath"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_jasm",
+      "type": "Organization",
+      "canonical_name": "Jamaath Ansari Sunnathul Mohammadiya",
+      "aliases": [
+        "JASM",
+        "Jamaath Ansari Sunnathul Mohammadiya"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_jmi",
+      "type": "Organization",
+      "canonical_name": "Jamaathe Millathi Ibrahim",
+      "aliases": [
+        "JMI",
+        "Jamaathe Millathi Ibrahim"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_mod",
+      "type": "Organization",
+      "canonical_name": "Ministry of Defense",
+      "aliases": [
+        "MOD",
+        "Ministry of Defense"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_mofa",
+      "type": "Organization",
+      "canonical_name": "Ministry of Foreign Affairs",
+      "aliases": [
+        "MOFA",
+        "Ministry of Foreign Affairs"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_nib",
+      "type": "Organization",
+      "canonical_name": "National Intelligence Bureau",
+      "aliases": [
+        "NIB",
+        "National Intelligence Bureau"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_nsc",
+      "type": "Organization",
+      "canonical_name": "National Security Council",
+      "aliases": [
+        "NSC",
+        "National Security Council"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_ntj",
+      "type": "Organization",
+      "canonical_name": "National Thowheed Jamath",
+      "aliases": [
+        "NTJ",
+        "National Thowheed Jamath"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_psc",
+      "type": "Organization",
+      "canonical_name": "Select Committee of Parliament of the Easter Attack",
+      "aliases": [
+        "PSC",
+        "Select Committee of Parliament of the Easter Attack"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_stf",
+      "type": "Organization",
+      "canonical_name": "Special Task Force",
+      "aliases": [
+        "STF",
+        "Special Task Force"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_slji",
+      "type": "Organization",
+      "canonical_name": "Sri Lanka Jamaat – E- Islami Organisation",
+      "aliases": [
+        "SLJI",
+        "Sri Lanka Jamaat – E- Islami Organisation"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_sljism",
+      "type": "Organization",
+      "canonical_name": "Sri Lanka Jamaat- E-Islami Student Movement",
+      "aliases": [
+        "SLJISM",
+        "Sri Lanka Jamaat- E-Islami Student Movement"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_sltj",
+      "type": "Organization",
+      "canonical_name": "Sri Lanka Thowheed Jamath",
+      "aliases": [
+        "SLTJ",
+        "Sri Lanka Thowheed Jamath"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_sis",
+      "type": "Organization",
+      "canonical_name": "State Intelligence Service",
+      "aliases": [
+        "SIS",
+        "State Intelligence Service"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_tid",
+      "type": "Organization",
+      "canonical_name": "Terrorist Investigation Department",
+      "aliases": [
+        "TID",
+        "Terrorist Investigation Department"
+      ],
+      "source_page": 18
+    },
+    {
+      "id": "O_wamy",
+      "type": "Organization",
+      "canonical_name": "World Assembly of Muslim Youth",
+      "aliases": [
+        "WAMY",
+        "World Assembly of Muslim Youth"
+      ],
+      "source_page": 18
+    }
+  ],
+  "titles": {
+    "ASP": "Assistant Superintendent of Police",
+    "CI": "Chief Inspector of Police",
+    "CDS": "Chief of Defence Staff",
+    "DIG": "Deputy Inspector General",
+    "IGP": "Inspector General of Police",
+    "IP": "Inspector of Police",
+    "PC": "Police Constable",
+    "Sgt": "Sargent of Police",
+    "SDIG": "Senior Deputy Inspector General",
+    "SSP": "Senior Superintendent of Police",
+    "SI": "Sub-Inspector of Police",
+    "SP": "Superintendent of Police"
+  },
+  "other_abbreviations": {
+    "CNI": "Chief of National Intelligence",
+    "ICM": "Intelligence Coordinating Meeting",
+    "PTA": "Prevention of Terrorism Act No.7 of 1979"
+  }
+}
