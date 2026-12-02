@@ -1,0 +1,21 @@
+a,b,why,conflict
+Person::igp,Person::nandana munasinghe,review: IGP -> Nandana Munasinghe,pujith jayasundara  ≠  nandana munasinghe
+Person::director sis,Person::directorate of military intelligence,review: Director SIS -> Directorate of Military Intelligence,nilantha jayawardhena  ≠  directorate of military intelligence
+Person::secretary defence,Person::sanjay mitra,review: Secretary Defence -> Sanjay Mitra,hem asiri fernando  ≠  sanjay mitra
+Person::secretary of defence,Person::sanjay mitra,review: Secretary of Defence -> Sanjay Mitra,hem asiri fernando  ≠  sanjay mitra
+Person::defence secretary,Person::sanjay mitra,review: Defence Secretary -> Sanjay Mitra,hem asiri fernando  ≠  sanjay mitra
+Person::deputy inspector general,Person::ravi senevirathne,review: Deputy Inspector General -> Ravi Senevirathne,nandana munasinghe  ≠  ravi senevirathne
+Person::deputy inspector general,Person::nilantha jayawardena,review: Deputy Inspector General -> Nilantha Jayawardena,nandana munasinghe  ≠  nilantha jayawardhena
+Person::director dmi,Person::suresh salley,review: Director DMI -> Suresh Salley,directorate of military intelligence  ≠  suresh salley
+Person::director of sis,Person::directorate of military intelligence,review: Director of SIS -> Directorate of Military Intelligence,nilantha jayawardhena  ≠  directorate of military intelligence
+Person::secretary mofa,Person::prasad kariyawasam,review: Secretary MOFA -> Prasad Kariyawasam,foreign affairs  ≠  prasad kariyawasam
+Person::sis director,Person::directorate of military intelligence,review: SIS Director -> Directorate of Military Intelligence,nilantha jayawardhena  ≠  directorate of military intelligence
+Person::de silva,Person::nalaka de silva,review: De Silva -> Nalaka De Silva,de silva  ≠  nalaka silva
+Person::jayasundara,Person::waruna jayasundara,review: Jayasundara -> Waruna Jayasundara,pujith jayasundara  ≠  waruna jayasundara
+Person::fernando,Person::niel fernando,review: Fernando -> Niel Fernando,hem asiri fernando  ≠  niel fernando
+Person::amith weerasinghe,Person::weerasinghe,review: Amith Weerasinghe -> Weerasinghe,amith weerasinghe  ≠  suminda nihal weerasinghe
+Person::jayasinghe,Person::upali jayasinghe,review: Jayasinghe -> Upali Jayasinghe,de s jayasinghe  ≠  upali jayasinghe
+Person::kamal perera,Person::perera,review: Kamal Perera -> Perera,kamal perera  ≠  dinupa nuwan perera
+Person::pathinayake,Person::shelton pathinayake,review: Pathinayake -> Shelton Pathinayake,lalith pathinayake  ≠  shelton pathinayake
+Person::rasheed mohamed,Person::rasheed mohamed ibrahim,review: Rasheed Mohammad -> Rasheed Mohamed Ibrahim,rasheed mohamed  ≠  rashid mohamed ibrahim
+Person::shani abesekera,Person::shani abeysekara,review: Shani Abesekera -> Shani Abeysekara,shani abesekera  ≠  shani abeyasekara

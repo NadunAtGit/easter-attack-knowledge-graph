@@ -1,0 +1,223 @@
+kind,type,name,merge_into,score,n_name,n_target,approve,note
+title,Person,IGP,Pujith Jayasundera,9,17,9,y,3 options: approve at most ONE
+title,Person,IGP,Jayasundara,2,17,3,n,3 options: approve at most ONE
+title,Person,IGP,Nandana Munasinghe,2,17,9,n,3 options: approve at most ONE
+title,Person,Director SIS,Nilantha Jayawardena,26,13,26,y,2 options: approve at most ONE
+title,Person,Director SIS,Operative,1,13,1,n,2 options: approve at most ONE
+title,Person,Secretary Defence,Hemasiri Fernando,13,7,12,y,3 options: approve at most ONE
+title,Person,Secretary Defence,Sanjay Mitra,1,7,1,n,3 options: approve at most ONE
+title,Person,Secretary Defence,Fernando,1,7,2,n,3 options: approve at most ONE
+title,Person,Inspector General of Police,Pujith Jayasundera,9,4,9,y,3 options: approve at most ONE
+title,Person,Inspector General of Police,Jayasundara,2,4,3,n,3 options: approve at most ONE
+title,Person,Inspector General of Police,Nandana Munasinghe,2,4,9,n,3 options: approve at most ONE
+title,Person,President,Sirisena,22,3,14,n,3 options: approve at most ONE
+title,Person,President,Maithripala Sirisena,8,3,8,n,3 options: approve at most ONE
+title,Person,President,Maithreepala Sirisena,3,3,2,y,3 options: approve at most ONE
+title,Person,"Director, State Intelligence Service",Nilantha Jayawardena,26,2,26,y,2 options: approve at most ONE
+title,Person,"Director, State Intelligence Service",Operative,1,2,1,n,2 options: approve at most ONE
+title,Person,Secretary of Defence,Hemasiri Fernando,10,2,12,y,3 options: approve at most ONE
+title,Person,Secretary of Defence,Sanjay Mitra,1,2,1,n,3 options: approve at most ONE
+title,Person,Secretary of Defence,Fernando,1,2,2,n,3 options: approve at most ONE
+title,Person,CDS,Ravindra Wijegunaratne,1,1,1,y,
+title,Person,Defence Secretary,Hemasiri Fernando,13,1,12,y,3 options: approve at most ONE
+title,Person,Defence Secretary,Sanjay Mitra,1,1,1,n,3 options: approve at most ONE
+title,Person,Defence Secretary,Fernando,1,1,2,n,3 options: approve at most ONE
+title,Person,Deputy Director SIS,Nilantha Jayawardena,26,1,26,n,2 options: approve at most ONE
+title,Person,Deputy Director SIS,Operative,1,1,1,n,2 options: approve at most ONE
+title,Person,Deputy Inspector General,Nandana Munasinghe,10,1,9,n,3 options: approve at most ONE
+title,Person,Deputy Inspector General,Ravi Senevirathne,8,1,6,n,3 options: approve at most ONE
+title,Person,Deputy Inspector General,Nilantha Jayawardena,5,1,26,n,3 options: approve at most ONE
+title,Person,"Director, Directorate of Military Intelligence",Operative,1,1,1,n,3 options: approve at most ONE
+title,Person,"Director, Directorate of Military Intelligence",Suresh Salley,1,1,1,n,3 options: approve at most ONE
+title,Person,"Director, Directorate of Military Intelligence",Nilantha Jayawardena,1,1,26,n,3 options: approve at most ONE
+title,Person,Director DMI,Operative,1,1,1,n,3 options: approve at most ONE
+title,Person,Director DMI,Suresh Salley,1,1,1,n,3 options: approve at most ONE
+title,Person,Director DMI,Nilantha Jayawardena,1,1,26,n,3 options: approve at most ONE
+title,Person,Director General of Cultural Affairs,Mahesh Senanayake,1,1,5,n,3 options: approve at most ONE
+title,Person,Director General of Cultural Affairs,Krishantha De Silva,1,1,3,n,3 options: approve at most ONE
+title,Person,Director General of Cultural Affairs,Nilantha Jayawardena,1,1,26,n,3 options: approve at most ONE
+title,Person,Director of SIS,Nilantha Jayawardena,26,1,26,y,2 options: approve at most ONE
+title,Person,Director of SIS,Operative,1,1,1,n,2 options: approve at most ONE
+title,Person,Director Western Province Intelligence Division,Prasanna Brahmanage,2,1,2,y,3 options: approve at most ONE
+title,Person,Director Western Province Intelligence Division,Prasanna,2,1,2,n,3 options: approve at most ONE
+title,Person,Director Western Province Intelligence Division,Operative,1,1,1,n,3 options: approve at most ONE
+title,Person,Prime Minister,Wickremasinghe,7,1,6,y,3 options: approve at most ONE
+title,Person,Prime Minister,Rauf Hakeem,2,1,4,n,3 options: approve at most ONE
+title,Person,Prime Minister,Rishard Bathiudeen,2,1,5,n,3 options: approve at most ONE
+title,Person,"Secretary, Ministry of Foreign Affairs",Law and Order and Southern Development,2,1,2,n,2 options: approve at most ONE
+title,Person,"Secretary, Ministry of Foreign Affairs",Prasad Kariyawasam,1,1,1,y,2 options: approve at most ONE
+title,Person,Secretary MOFA,Law and Order and Southern Development,2,1,2,n,2 options: approve at most ONE
+title,Person,Secretary MOFA,Prasad Kariyawasam,1,1,1,y,2 options: approve at most ONE
+title,Person,SIS Director,Nilantha Jayawardena,26,1,26,y,2 options: approve at most ONE
+title,Person,SIS Director,Operative,1,1,1,n,2 options: approve at most ONE
+title,Person,SSP of SIS,Shani Abeysekera,3,1,6,n,3 options: approve at most ONE
+title,Person,SSP of SIS,Chandana Athukorla,3,1,4,n,3 options: approve at most ONE
+title,Person,SSP of SIS,Dissanayake,2,1,1,n,3 options: approve at most ONE
+merge,Communication,C4 A,C4A,86,1,1,y,
+merge,Communication,Video urging boycott of elections (25 Jan 2018),Video urging boycott of elections (4 Feb 2018),90,1,1,n,
+merge,Incident,Easter Sunday attacks,Easter Sunday attacks 2019,89,10,2,y,2 options: approve at most ONE
+merge,Incident,Easter Sunday attacks,Easter Sunday bomb attacks,89,10,1,n,2 options: approve at most ONE
+merge,Incident,Easter attack,Easter Sunday attack,79,3,1,n,3 options: approve at most ONE
+merge,Incident,Easter attack,Easter Sunday suicide attack,63,3,1,n,3 options: approve at most ONE
+merge,Incident,Easter attack,Easter Sunday terrorist attack,60,3,1,y,3 options: approve at most ONE
+merge,Incident,21 April 2019 Easter Sunday attacks,Easter Sunday attacks,75,2,10,y,2 options: approve at most ONE
+merge,Incident,21 April 2019 Easter Sunday attacks,Easter Sunday attacks 2019,69,2,2,n,2 options: approve at most ONE
+merge,Incident,Aliyar junction incident,Kaththankudi Aliyar Junction incident,79,2,1,y,
+merge,Incident,Wanathawilluwa explosions,Wanathawilluwa explosives cache,82,2,2,y,
+merge,Incident,Wanathawilluwa explosives cache,Wanathawilluwa explosives discovery,85,2,1,y,
+merge,Incident,Beruwela incident,Beruwela violent incident,81,1,1,y,
+merge,Incident,December 2006 Kattankudy violence,October 2006 Kattankudy violence,89,1,1,n,
+merge,Incident,Easter bomb attacks,Easter Sunday bomb attacks,84,1,1,y,
+merge,Incident,Easter Sunday attack,Easter Sunday attacks 2019,87,1,2,n,4 options: approve at most ONE
+merge,Incident,Easter Sunday attack,Easter Sunday bomb attacks,87,1,1,n,4 options: approve at most ONE
+merge,Incident,Easter Sunday attack,Easter Sunday suicide attack,83,1,1,n,4 options: approve at most ONE
+merge,Incident,Easter Sunday attack,Easter Sunday terrorist attack,80,1,1,y,4 options: approve at most ONE
+merge,Incident,Mawanella Buddha statue incident,Mawanella incident,72,1,4,y,
+merge,Incident,Nuwara Eliya training camp,"Training Camp – Blue Eye Inn, Nuwara Eliya",40,1,1,y,2 options: approve at most ONE
+merge,Incident,Nuwara Eliya training camp,Training camp Nuwara Eliya June 2018,48,1,1,n,2 options: approve at most ONE
+merge,Incident,October 2004 Kattankuddy incident,October 2006 Kattankudy violence,83,1,1,n,
+merge,Incident,Rambewa training camp,Rambewa training camp November 2017,75,1,1,y,
+merge,Incident,Training camp 1‑2 December 2018,Training camp 3‑4 November 2018,84,1,1,n,
+merge,Incident,Training camp 20‑22 July 2018,Training Camp 26‑28 Aug 2018,84,1,1,n,3 options: approve at most ONE
+merge,Incident,Training camp 20‑22 July 2018,Training camp 7‑8 July 2018,89,1,1,n,3 options: approve at most ONE
+merge,Incident,Training camp 20‑22 July 2018,Training Camp July 2018,88,1,1,n,3 options: approve at most ONE
+merge,Incident,Training Camp 26‑28 Aug 2018,Training camp 7‑8 July 2018,84,1,1,n,
+merge,Incident,Training camp 7‑8 July 2018,Training Camp July 2018,92,1,1,n,
+merge,Incident,Training Camp July 2018,Training Camp July 2018 (second),87,1,1,n,
+merge,Incident,Zion Church attack,Zion Church Batticaloa attack,77,1,2,y,
+merge,Location,Zion Church,"Zion Church, Batticaloa",67,3,1,y,
+merge,Location,Wanathawilluwa,Wanathawilluwa site,85,2,1,y,
+merge,Location,Al Zuhriya Arabic School,Islahiya Arabic School,83,1,1,n,
+merge,Location,Kalmunai,Palamunai,82,1,1,n,
+merge,Location,St. Anthony’s Church,"St. Anthony’s Church, Kochchikade",76,1,1,y,
+merge,Location,St. Sebastian’s Church,"St. Sebastian’s Church, Katuwapitiya",76,1,1,y,
+merge,Location,Taj Samudra,Taj Samudra Hotel,79,1,1,y,
+merge,Location,Wanathavilluwa,Wanathawilluwa,93,1,2,y,
+merge,Meeting,National Security Council,National Security Council meeting,86,1,1,y,
+merge,Organization,Commission of Inquiry,Commission of Inquiry (COI),91,72,1,y,
+merge,Organization,Ministry of Defense,Ministry of Defense (Sri Lanka),79,7,1,y,
+merge,Organization,Indian intelligence,Indian intelligence apparatus,79,2,1,y,
+merge,Organization,Sri Lanka Army,Sri Lanka Navy,86,2,1,n,
+merge,Organization,Abdul Jawaadh Alim Waliyyullah Trust,Alhaj Abdul Jawan Alim Waliullah Trust,84,1,1,y,
+merge,Organization,Alhaj Abdul Jawan Alim Waliullah Trust,Waliullah Trust,57,1,1,y,
+merge,Organization,Attorney General,Attorney General’s Department,71,1,6,y,
+merge,Organization,Department of Muslim Religious and Cultural Affairs,Muslim Religious and Cultural Affairs Department,75,1,1,y,
+merge,Organization,Ehewanu (Ikhwan) Muslimeen,Ehewanu Muslimeen,83,1,1,y,
+merge,Organization,Government of the day,Government of Turkey,83,1,2,n,
+merge,Organization,Indian High Commission,Sri Lankan High Commission,83,1,1,n,
+merge,Organization,Jamaat-E-Islami,Sri Lanka Jamaat – E- Islami Organisation,57,1,12,y,3 options: approve at most ONE
+merge,Organization,Jamaat-E-Islami,Sri Lanka Jamaat‑e‑Islami Organization,57,1,3,n,3 options: approve at most ONE
+merge,Organization,Jamaat-E-Islami,Sri Lanka Jamaat- E-Islami Student Movement,53,1,10,n,3 options: approve at most ONE
+merge,Organization,Ministry of Foreign Affairs,Ministry of Foreign Affairs (Sri Lanka),84,1,1,y,2 options: approve at most ONE
+merge,Organization,Ministry of Foreign Affairs,Ministry of Religious Affairs,86,1,1,n,2 options: approve at most ONE
+merge,Organization,Muslim Council,Muslim Council of Sri Lanka,68,1,1,y,
+merge,Organization,National Intelligence Bureau,National Intelligence Service,84,1,1,n,
+merge,Organization,National Intelligence Service,State Intelligence Service,84,1,38,n,
+merge,Organization,Sinhala Ravaya,Sinhala Rawaya,93,1,1,y,
+merge,Organization,Sinhala Rawaya,Sinhalese Rawaya,87,1,1,y,
+merge,Organization,Sri Lankan High Commission,Sri Lankan High Commission in Islamabad,80,1,1,n,
+merge,Organization,Turkish Embassy,Turkish Embassy in Colombo,73,1,1,y,
+merge,Person,Zaharan,Zaharan Hashmi,67,114,1,y,
+merge,Person,Sadeeq,Sajid Sadeeq,67,23,1,n,
+merge,Person,Shahid,Shahid Abdulla,60,17,1,y,
+merge,Person,Azad,Azad Salley,53,8,1,n,
+merge,Person,Hajjul Akbar,Rasheed Hajjul Akbar,75,8,3,y,
+merge,Person,Maithripala Sirisena,Sirisena,57,8,14,y,
+merge,Person,Nalaka De Silva,Nalaka Silva,89,5,3,y,
+merge,Person,Ameer,Sameer,91,3,1,n,
+merge,Person,De Silva,Krishantha De Silva,59,3,3,n,3 options: approve at most ONE
+merge,Person,De Silva,Nalaka De Silva,70,3,5,n,3 options: approve at most ONE
+merge,Person,De Silva,Thushan Felix De Silva,53,3,2,n,3 options: approve at most ONE
+merge,Person,Jayasundara,Pujith Jayasundara,76,3,2,n,2 options: approve at most ONE
+merge,Person,Jayasundara,Waruna Jayasundara,76,3,1,n,2 options: approve at most ONE
+merge,Person,Mohamed Aliyar Marzook Rila,Rila,26,3,1,y,
+merge,Person,Muhamad Zufyan Muhamad Zafras,Zafras,34,3,1,y,
+merge,Person,Wijedasa Rajapakse,Wijedasa Rajapaksha,92,3,1,y,
+merge,Person,Chanaka Jayarathne,Shanaka Jayaratne,91,2,1,y,
+merge,Person,De. S. Jayasinghe,Jayasinghe,80,2,1,n,
+merge,Person,Dias,Roshan Dias,53,2,1,y,
+merge,Person,Dinupa Nuwan Perera,Perera,48,2,2,n,
+merge,Person,Fernando,Hemasiri Fernando,64,2,12,n,2 options: approve at most ONE
+merge,Person,Fernando,Niel Fernando,76,2,1,n,2 options: approve at most ONE
+merge,Person,Haja Mohideen,Haji Mohideen,92,2,1,n,
+merge,Person,Hisbullah,M.L.A.M. Hisbullah,69,2,1,y,
+merge,Person,Irfan,N.M. Irfan,71,2,1,y,
+merge,Person,Krishantha,Krishantha De Silva,69,2,3,y,
+merge,Person,Lalith Pathinayake,Pathinayake,76,2,1,n,
+merge,Person,Maithreepala Sirisena,Maithripala Sirisena,93,2,8,y,2 options: approve at most ONE
+merge,Person,Maithreepala Sirisena,Sirisena,55,2,14,n,2 options: approve at most ONE
+merge,Person,Mohomad Nafeez Mohomad Navith,Navith,34,2,1,y,
+merge,Person,Perera,Shammil Perera,60,2,1,n,2 options: approve at most ONE
+merge,Person,Perera,Wimalasena Perera,52,2,1,n,2 options: approve at most ONE
+merge,Person,Prasanna,Prasanna Brahmanage,59,2,2,y,
+merge,Person,R.M. Ibrahim,Rasheed Mohamed Ibrahim,65,2,2,y,2 options: approve at most ONE
+merge,Person,R.M. Ibrahim,Rashid Mohomad Ibrahim,67,2,1,n,2 options: approve at most ONE
+merge,Person,Ranil Wickremasinghe,Ranil Wikramasinghe,92,2,1,y,2 options: approve at most ONE
+merge,Person,Ranil Wickremasinghe,Wickremasinghe,82,2,6,n,2 options: approve at most ONE
+merge,Person,Suminda Nihal Weerasinghe,Weerasinghe,61,2,2,n,
+merge,Person,Ahmad Ibn Taymiyyah,Ibn Taymiyyah,81,1,1,y,
+merge,Person,Ambassador of Turkey in Colombo,Ambassador of Turkey resident in Colombo,87,1,1,y,2 options: approve at most ONE
+merge,Person,Ambassador of Turkey in Colombo,Colombo,37,1,2,n,2 options: approve at most ONE
+merge,Person,Ambassador of Turkey resident in Colombo,Colombo,30,1,2,n,
+merge,Person,Amith Weerasinghe,Weerasinghe,79,1,2,n,
+merge,Person,Archbishop of Colombo,Colombo,50,1,2,n,
+merge,Person,Asath Salley,Azath Salley,92,1,5,y,
+merge,Person,Azath,Azath Salley,59,1,5,y,
+merge,Person,Bandara,Sanjeewa Bandara,61,1,2,n,3 options: approve at most ONE
+merge,Person,Bandara,Senarath Bandara,61,1,3,n,3 options: approve at most ONE
+merge,Person,Bandara,Sooriya Bandara,64,1,1,n,3 options: approve at most ONE
+merge,Person,Bathiudeen,Rishad Bathiudeen,74,1,1,n,3 options: approve at most ONE
+merge,Person,Bathiudeen,Rishard Bathiudeen,71,1,4,n,3 options: approve at most ONE
+merge,Person,Bathiudeen,Riyaj Bathiudeen,77,1,1,n,3 options: approve at most ONE
+merge,Person,Buwaneka Herath,Herath,57,1,1,y,
+merge,Person,Chandana,Chandana Athukorala,59,1,1,y,3 options: approve at most ONE
+merge,Person,Chandana,Chandana Athukorla,62,1,2,n,3 options: approve at most ONE
+merge,Person,Chandana,Chandana Athukotala,59,1,1,n,3 options: approve at most ONE
+merge,Person,Dayasiri Jayasekara,Jayasekara,69,1,2,y,
+merge,Person,Dissanayake,Mahinda Dissanayake,73,1,1,n,
+merge,Person,Dummalasooriya Police Station OIC,OIC Dummalasooriya Police Station,88,1,1,y,
+merge,Person,G.O. Perera,Perera,75,1,2,n,
+merge,Person,Ibrahim,R.M. Ibrahim,78,1,2,n,3 options: approve at most ONE
+merge,Person,Ibrahim,Rasheed Mohamed Ibrahim,47,1,2,n,3 options: approve at most ONE
+merge,Person,Ibrahim,Rashid Mohomad Ibrahim,48,1,1,n,3 options: approve at most ONE
+merge,Person,Illesinghe,Tillekeratne Illesinghe,61,1,1,y,
+merge,Person,Jayasinghe,Upali Jayasinghe,77,1,2,n,
+merge,Person,Kamal Perera,Perera,67,1,2,n,
+merge,Person,Lal Perera,Perera,75,1,2,n,
+merge,Person,Liyanage,M. Sagara Wilegoda Liyanage,47,1,1,y,2 options: approve at most ONE
+merge,Person,Liyanage,Sagara Liyanage,70,1,1,n,2 options: approve at most ONE
+merge,Person,M.H. Abdul Haleem,M.H.M. Haleem,79,1,1,y,
+merge,Person,M. Latheef,M.R. Latheef,90,1,2,y,
+merge,Person,M.N. Ameen,Mohomed Unais Mohomed Ameen,50,1,1,n,2 options: approve at most ONE
+merge,Person,M.N. Ameen,N.M. Ameen,78,1,3,y,2 options: approve at most ONE
+merge,Person,M.S.M. Abdulla,Mohammad Ibrahim Sadeeq Abdulla,51,1,6,n,
+merge,Person,M.S.M. Sufiyan,Sufiyan,70,1,1,y,
+merge,Person,M. Sagara Wilegoda Liyanage,Sagara Liyanage,73,1,1,y,
+merge,Person,Mohomed Muhushin Asma Ahamed,Mohomed Muhushin Ishak Ahamed,91,1,2,n,
+merge,Person,Mohamad Razik Mohamad Thasleen,Thasleen,42,1,1,y,
+merge,Person,Mohammad Rizvi,Moulavi Mohammad Rizvi,76,1,1,y,
+merge,Person,Mujeebur Rahuman,Mujibur Rahuman,90,1,1,y,
+merge,Person,Munasinghe,Nandana Munasinghe,71,1,9,y,
+merge,Person,Nishantha,Nishantha De Soysa,67,1,1,y,
+merge,Person,Pathinayake,Shelton Pathinayake,73,1,1,n,
+merge,Person,Pujith,Pujith Jayasundara,50,1,2,y,2 options: approve at most ONE
+merge,Person,Pujith,Pujith Jayasundera,50,1,7,n,2 options: approve at most ONE
+merge,Person,Rajapaksha,Wijedasa Rajapaksha,69,1,1,n,
+merge,Person,Rasheed Mohammad,Rasheed Mohamed Ibrahim,79,1,2,force,
+merge,Person,Ratnayake,Sagala Ratnayake,72,1,2,y,
+merge,Person,Seyyadu Masoor Moulana,Seyyadu Mohammadu Paufas Moulana,73,1,1,n,
+merge,Person,Shani Abesekera,Shani Abeyasekara,88,1,1,n,2 options: approve at most ONE
+merge,Person,Shani Abesekera,Shani Abeysekara,90,1,1,y,2 options: approve at most ONE
+merge,Person,Shani Abeyasekara,Shani Abeysekera,91,1,3,y,
+merge,Person,Sufian,Sufiyan,92,1,1,y,
+merge,Person,Wasantha Wickremasinghe,Wickremasinghe,76,1,6,n,
+merge,Person,Weerasingha,Weerasinghe,91,1,2,y,
+merge,Person,Wickramasinghe,Wickremasinghe,93,1,6,n,
+manual,Incident,Easter Sunday bomb attacks,Easter Sunday attacks,,,,y,
+manual,Incident,Easter Sunday suicide attack,Easter Sunday attacks,,,,y,
+manual,Incident,Easter Sunday terrorist attack,Easter Sunday attacks,,,,y,
+manual,Person,Rishad Bathiudeen,Rishard Bathiudeen,,,,y,
+manual,Person,Chandana Athukorla,Chandana Athukorala,,,,y,
+manual,Person,Chandana Athukotala,Chandana Athukorala,,,,y,
+manual,Person,Wickremasinghe,Ranil Wickremasinghe,,,,y,
+manual,Person,Rashid Mohomad Ibrahim,Rasheed Mohamed Ibrahim,,,,force,
