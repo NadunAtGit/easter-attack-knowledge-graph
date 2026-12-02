@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #0b0d12;
+  --color-panel: #12151c;
+  --color-line: #232836;
+  --color-accent: #c8a24a;
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-ink text-zinc-200 antialiased; }
+
+/* thin, dark scrollbars */
+* { scrollbar-width: thin; scrollbar-color: #2a2f3c transparent; }

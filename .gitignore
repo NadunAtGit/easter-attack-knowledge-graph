@@ -35,3 +35,6 @@ neo4j/
 Thumbs.db
 .vscode/
 .idea/
+
+frontend/node_modules/
+frontend/dist/
